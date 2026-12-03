@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "author": "Anonymous maker",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-ir-receiver", "id": "ir1", "top": 104.25, "left": 286.22, "attrs": {} },
+    { "type": "wokwi-ir-remote", "id": "remote1", "top": -48, "left": -192, "attrs": {} },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": -80.4,
+      "left": 157.4,
+      "attrs": { "color": "blue" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": -43.75,
+      "left": 229,
+      "rotate": 180,
+      "attrs": { "value": "1000" }
+    }
+  ],
+  "connections": [
+    [ "uno:5V", "ir1:VCC", "red", [ "v48.5", "h156.8" ] ],
+    [ "uno:GND.2", "ir1:GND", "black", [ "v38.9", "h137.7" ] ],
+    [ "ir1:DAT", "uno:A0", "green", [ "v28.8", "h-115.2" ] ],
+    [ "uno:GND.1", "led1:C", "black", [ "v0" ] ],
+    [ "r1:2", "led1:A", "green", [ "v0" ] ],
+    [ "uno:2", "r1:1", "green", [ "v-28.2", "h51.5" ] ]
+  ],
+  "dependencies": {}
+}
