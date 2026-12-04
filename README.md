@@ -1,2 +1,2 @@
 # Wokwi
-projetos de circuitos feitos no Wokwi
+Projetos de circuitos feitos no Wokwi
