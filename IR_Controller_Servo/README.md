@@ -1,0 +1,2 @@
+# Controlador IR + Servo Motor
+Projeto simples de controlador infravermelho que controla um servo motor a partir dos botões de 0 a 9, posicionando o motor em ângulos múltiplos de 18°. Os botões de ⏮️ Anterior e Próximo ⏭️ também direcionam o servo para a posição inicial ou final, respectivamente.
